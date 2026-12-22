@@ -49,7 +49,7 @@
   <a href="#services" data-i18n="services">Our Services</a>
   <a href="#documents" data-i18n="documents">Documents Required</a>
   <a href="#contact" data-i18n="contactNav">Contact</a>
-  <label class="language-picker" hidden>
+  <label class="language-picker">
     <span data-i18n="language">Website language</span>
     <select id="site-language">
       <option value="en" lang="en">English</option>
@@ -105,7 +105,7 @@
       <div class="subservice">
         <h3 data-i18n="panFind">PAN Card – Find/Search</h3>
         <p><strong data-i18n="documents">Documents Required</strong></p>
-        <ol><li data-i18n="Aadhaar"> Aadhaar Card (photo).</li></ol>
+        <li data-i18n="aadhaarPhoto">Aadhaar Card (photo).</li>
         <div class="charges"><p><strong data-i18n="charge200">Our Service Charge: ₹200.</strong></p></div>
       </div>
     </article>
@@ -307,3 +307,4 @@
         element.textContent = language === 'hi' ? labels[0] : language === 'ta' ? labels[1] : english;
       }
       document.documentElement.lang
+  
