@@ -306,5 +306,17 @@
       for (const { element, english, translations: labels } of localizedText) {
         element.textContent = language === 'hi' ? labels[0] : language === 'ta' ? labels[1] : english;
       }
-      document.documentElement.lang
+      document.documentElement.lang = language === 'hi' ? 'hi' : language === 'ta' ? 'ta' : 'en';
+}
+
+languagePicker.hidden = false;
+
+languageSelect.addEventListener('change', function () {
+  setLanguage(this.value);
+});
+
+setLanguage(languageSelect.value);
+
+})();
+</script>
   
