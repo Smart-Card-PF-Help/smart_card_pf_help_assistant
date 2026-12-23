@@ -1,22 +1,20 @@
-<!DOCTYPE html>
-<html lang="en-IN">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Smart Card & PF Help Assistant provides assistance with Aadhaar, PAN, Voter ID, PF services and Tamil Nadu Police Verification.">
-  <link rel="canonical" href="https://amancoc501-ux.github.io/smart_card_pf_help_assistant/">
-  <title>Smart Card &amp; PF Help Assistant</title>
+<!DOCTYPE html><html lang="en-IN">
   <style>
+    /* existing styles */
+</style>
+<link rel="canonical" href="https://smart-card-pf-help.github.io/smart_card_pf_help_assistant/" />
+</head>
+    :root { --navy:#12345a; --blue:#1769aa; --pale:#eef5fb; --ink:#243447; --muted:#64748b; --line:#dbe5ef; --green:#16834a; }
     * { box-sizing:border-box; }
     body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#f6f8fb; line-height:1.6; }
     header { background:linear-gradient(135deg,#12345a,#1769aa); color:#fff; padding:42px 18px 36px; text-align:center; }
     header h1 { margin:0 0 8px; font-size:clamp(26px,5vw,38px); letter-spacing:.3px; }
     header p { margin:0; opacity:.92; font-size:16px; }
-    nav { background:#fff; border-bottom:1px solid var(--line); padding:12px 10px; text-align:center; }
+    nav { background:#fff; border-bottom:1px solid var(--line); padding:12px 10px; text-align:center; position:sticky; top:0; z-index:5; }
     nav a { color:var(--navy); text-decoration:none; font-weight:700; margin:0 10px; font-size:14px; }
     .language-picker { display:inline-flex; align-items:center; gap:8px; color:var(--navy); font-size:14px; margin:4px 10px; }
     .language-picker[hidden] { display:none; }
-    .language-picker select { font:inherit; .language-picker select {font: inherit; border: 1px solid #ccc; padding: 6px 10px; }
+    .language-picker select { font:inherit; color:inherit; background:#fff; border:1px solid var(--muted); border-radius:6px; padding:6px 8px; min-height:36px; }
     main [id] { scroll-margin-top:110px; }
     main { max-width:1000px; margin:28px auto; padding:0 16px 40px; }
     .intro { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; margin-bottom:24px; }
