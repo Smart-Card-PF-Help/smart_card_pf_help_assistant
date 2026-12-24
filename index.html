@@ -297,8 +297,8 @@ voterCharge: ["हमारा सेवा शुल्क: ₹200", "எங்
       contactIntro: ["हमारी सेवाओं से जुड़े सामान्य सवालों के लिए व्हाट्सऐप पर हमसे संपर्क करें।","எங்கள் சேவைகள் குறித்த பொதுவான கேள்விகளுக்கு வாட்ஸ்அப் மூலம் எங்களைத் தொடர்புகொள்ளுங்கள்."],
       chatOnWhatsApp: ["व्हाट्सऐप पर चैट करें","வாட்ஸ்அப்பில் உரையாடுங்கள்"]
     };
-    const languageSelect = document.querySelector('#site-language');
-    const languagePicker = languageSelect.closest('label');
+        const languageSelect = document.querySelector('#site-language');
+
     const localizedText = [...document.querySelectorAll('[data-i18n]')].map((element) => ({
       element,
       english: element.textContent,
@@ -306,7 +306,23 @@ voterCharge: ["हमारा सेवा शुल्क: ₹200", "எங்
     }));
 
     function setLanguage(language) {
+      document.documentElement.lang =
+        language === 'hi' ? 'hi-IN' :
+        language === 'ta' ? 'ta-IN' : 'en-IN';
+
       for (const { element, english, translations: labels } of localizedText) {
-        element.textContent = language === 'hi' ? labels[0] : language === 'ta' ? labels[1] : english;
+        if (language === 'en') {
+          element.textContent = english;
+        } else if (labels) {
+          element.textContent = labels[language === 'hi' ? 0 : 1];
+        }
       }
-      document.documentElement.lang = langua
+    }
+
+    languageSelect.addEventListener('change', () => {
+      setLanguage(languageSelect.value);
+    });
+
+    setLanguage(languageSelect.value);
+  })();
+</script>
